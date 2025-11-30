@@ -1,0 +1,110 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.empty-text {
+  color: #9ca3af;
+  font-size: 20px;
+  margin: 0;
+  font-weight: 500;
+}
+
+.task-list > * {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .empty-state {
+    padding: 40px 15px;
+  }
+
+  .empty-icon {
+    font-size: 48px;
+  }
+
+  .empty-text {
+    font-size: 14px;
+  }
+}
+
+.task-text-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  flex-grow: 1;
+}
+
+.task-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.task-description {
+  font-size: 13px;
+  color: #888;
+  margin-top: 3px;
+}
+
+
+.task-dates-row {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px; /* space between Start and Due dates */
+  margin-top: 4px;
+  font-size: 12px;
+  color: #666;
+}
+
+.task-date {
+  white-space: nowrap;
+}
+
+.edit-button {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: 0.2s ease;
+  opacity: 0.7;
+}
+
+.edit-button:hover {
+  background: #dbeafe;
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.edit-button:active {
+  transform: scale(0.95);
+}
+
+
