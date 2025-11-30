@@ -8,8 +8,6 @@ An AI-Assisted Task Management System built with Node.js + Express and React.js.
  - Dummy AI Suggestions Endpoint — Fetch static AI-generated task suggestions to quickly populate the task list.
  - User-Friendly UI — Simple and responsive interface designed for smooth and intuitive user interaction.
 
-
-
 * Steps to run Backend (Node.js + Express)
   S1 - cd index
   S2 - npm install
